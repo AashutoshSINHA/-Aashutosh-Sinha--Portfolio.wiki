@@ -1,0 +1,1 @@
+![Earth GIF](https://raw.githubusercontent.com/mupezzuol/mupezzuol/master/assets/earth.gif)
