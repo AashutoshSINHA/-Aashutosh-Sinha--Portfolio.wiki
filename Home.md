@@ -17,6 +17,7 @@ short-and-medium-haul transportation solution for the future intelligent transpo
 2. [Neurosky Mindwave-2](https://store.neurosky.com/)
 
 The MindWave Mobile 2 from NeuroSky, an EEG headset that safely measures and transfers the power spectrum (alpha waves, beta waves, etc.) data via Bluetooth Low Energy (BLE) or Bluetooth Classic to wirelessly communicate with your computer, iOS, or Android device.
+
 ![Neurosky Mindwave mobile 2](https://i.pinimg.com/originals/74/09/24/7409245f17ae1b2f46d20ce0b5823b58.jpg)
 
 3. [MIT Cheetah](https://biomimetics.mit.edu/)
