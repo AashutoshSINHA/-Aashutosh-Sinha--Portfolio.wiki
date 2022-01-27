@@ -1,1 +1,1 @@
-![Earth GIF](https://raw.githubusercontent.com/mupezzuol/mupezzuol/master/assets/earth.gif)
+![GIFY](https://media.giphy.com/media/l0MYrVJe0RJajnMpW/giphy.gif)
